@@ -1,0 +1,11 @@
+sale_id,product,category,quantity,unit_price,currency,sale_date,customer_id,city
+S001,Laptop,Electronics,2,8500,MAD,2026-07-01,C001,Kenitra
+S002, smartphone ,Electronics,3,3200,MAD,2026/07/02,C002,Rabat
+S003,Office Chair,Furniture,5,1450,MAD,03-07-2026,C003,Casablanca
+S004,LAPTOP,Electronics,1,8500,MAD,2026-07-04,C001,kenitra
+S005,Desk,Furniture,2,2300,MAD,2026-07-05,C004,Tanger
+S006,Smartphone,Electronics,2,3200,MAD,2026-07-06,C002,RABAT
+S006,Smartphone,Electronics,2,3200,MAD,2026-07-06,C002,RABAT
+S007,Keyboard,Accessories,4,450,MAD,2026-07-07,C005,
+S008,Mouse,Accessories,,180,MAD,2026-07-08,C003,Casablanca
+S009,Monitor,Electronics,2,2100,MAD,2026-07-09,C004,Tanger

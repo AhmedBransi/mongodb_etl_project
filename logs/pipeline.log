@@ -1,0 +1,5 @@
+2026-07-16 18:52:38,059 | INFO | Pipeline started
+2026-07-16 18:52:38,358 | INFO | Extraction completed: sales=10, customers=6, weather=1
+2026-07-16 18:52:38,372 | INFO | Transformation completed: sales=7, customers=5, weather=1
+2026-07-16 18:52:38,745 | INFO | Load completed: 13 records processed
+2026-07-16 18:52:38,775 | INFO | Pipeline finished successfully
